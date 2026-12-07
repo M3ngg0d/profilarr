@@ -28,7 +28,7 @@
     "dictionarry": {
       "repo": "https://github.com/Dictionarry-Hub/database",
       "branch": "v2",
-      "sha": "b0d52414"
+      "sha": "e4850ee7"
     },
     "dumpstarr": {
       "repo": "https://github.com/Dumpstarr/Database",
@@ -40,8 +40,8 @@
       "branch": "german",
       "sha": "66611bfc"
     },
-    "synced_at": "2026-12-06 14:27 UTC",
+    "synced_at": "2026-12-07 17:03 UTC",
     "namespaced_custom_formats": 88,
-    "namespaced_regular_expressions": 361
+    "namespaced_regular_expressions": 362
   }
 }
