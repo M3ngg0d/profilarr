@@ -28,19 +28,19 @@
     "dictionarry": {
       "repo": "https://github.com/Dictionarry-Hub/database",
       "branch": "v2",
-      "sha": "b7992329"
+      "sha": "7ebfea2d"
     },
     "dumpstarr": {
       "repo": "https://github.com/Dumpstarr/Database",
       "branch": "stable",
-      "sha": "d9257e7c"
+      "sha": "0ec8008e"
     },
     "trashgerman": {
       "repo": "https://github.com/Dictionarry-Hub/trash-pcd",
       "branch": "german",
       "sha": "70a9186c"
     },
-    "synced_at": "2026-12-17 11:42 UTC",
+    "synced_at": "2026-12-18 11:22 UTC",
     "namespaced_custom_formats": 88,
     "namespaced_regular_expressions": 362
   }
