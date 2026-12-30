@@ -33,14 +33,14 @@
     "dumpstarr": {
       "repo": "https://github.com/Dumpstarr/Database",
       "branch": "stable",
-      "sha": "73a6bad9"
+      "sha": "837c7c5b"
     },
     "trashgerman": {
       "repo": "https://github.com/Dictionarry-Hub/trash-pcd",
       "branch": "german",
       "sha": "1359a6c5"
     },
-    "synced_at": "2026-12-29 13:35 UTC",
+    "synced_at": "2026-12-30 12:52 UTC",
     "namespaced_custom_formats": 89,
     "namespaced_regular_expressions": 366
   }
